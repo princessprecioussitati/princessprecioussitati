@@ -1,0 +1,111 @@
+/* --- Emberharbour Master Stylesheet --- */
+:root {
+    --primary-teal: #0D9488;
+    --midnight: #0F172A;
+    --accent-lime: #BEF264;
+    --soft-slate: #F8FAFC;
+    --white: #FFFFFF;
+    --text-muted: #64748B;
+    --glass: rgba(255, 255, 255, 0.8);
+    --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', system-ui, sans-serif; }
+
+body { 
+    background-color: var(--soft-slate); 
+    color: var(--midnight); 
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- Unique Logo Design --- */
+.logo-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.logo-symbol {
+    width: 45px;
+    height: 45px;
+    background: linear-gradient(135deg, var(--primary-teal), var(--midnight));
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 900;
+    font-size: 1.4rem;
+    box-shadow: 0 4px 15px rgba(13, 148, 136, 0.3);
+}
+
+.logo-name {
+    font-weight: 800;
+    font-size: 1.5rem;
+    color: var(--midnight);
+    letter-spacing: -0.5px;
+    text-transform: uppercase;
+}
+
+/* --- Navigation --- */
+header {
+    background: var(--glass);
+    backdrop-filter: blur(10px);
+    padding: 1rem 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--midnight);
+    margin-left: 1.8rem;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: var(--transition);
+}
+
+nav a:hover, nav a.active { color: var(--primary-teal); }
+
+.portfolio-link {
+    background: var(--midnight);
+    color: white !important;
+    padding: 8px 16px;
+    border-radius: 8px;
+}
+
+/* --- Page Structure --- */
+.container { flex: 1; width: 85%; max-width: 1100px; margin: 4rem auto; }
+
+.reveal { animation: revealUp 0.8s forwards; }
+@keyframes revealUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h1 { font-size: 3rem; margin-bottom: 1.5rem; line-height: 1.1; }
+.accent { color: var(--primary-teal); }
+
+/* --- Components --- */
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 3rem; }
+.card { background: white; padding: 2.5rem; border-radius: 24px; border: 1px solid #E2E8F0; transition: var(--transition); }
+.card:hover { transform: translateY(-10px); box-shadow: 0 20px 40px rgba(15, 23, 42, 0.1); border-color: var(--primary-teal); }
+
+.icon-circle { 
+    width: 60px; height: 60px; background: #F0FDFA; 
+    color: var(--primary-teal); border-radius: 50%; 
+    display: flex; align-items: center; justify-content: center; 
+    font-size: 1.5rem; margin-bottom: 1.5rem; 
+}
+
+/* --- Footer --- */
+footer { background: var(--midnight); color: white; padding: 4rem 8%; text-align: center; }

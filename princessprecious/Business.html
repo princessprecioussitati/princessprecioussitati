@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Business | PRINCESS PRECIOUS</title>
+    <link rel="stylesheet" href="design.css">
+    <style>
+        /* Force footer to bottom */
+        html, body {
+            height: 100%;
+            margin: 0;
+        }
+        body {
+            display: flex;
+            flex-direction: column;
+        }
+        .container {
+            flex: 1 0 auto; /* This pushes the footer down */
+        }
+        footer {
+            flex-shrink: 0;
+        }
+
+        /* Business Section Styles */
+        .business-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .biz-card {
+            background: white;
+            border: 1px solid var(--gold);
+            border-radius: 15px;
+            padding: 2rem;
+            transition: var(--transition);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .biz-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--hover-pink);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        .external-link {
+            margin-top: 1.5rem;
+            color: var(--gold);
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: var(--transition);
+        }
+        .external-link:hover {
+            color: var(--navy-text);
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header class="header-bar">
+        <a href="index.html" class="logo" style="text-decoration:none;">PRINCESS PRECIOUS</a>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="Education.html">Education</a>
+            <a href="hobby.html">Hobbies</a>
+            <a href="Business.html" class="active">Business</a>
+            <a href="Contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main class="container reveal">
+        <h1 style="text-align: center;">Professional Ventures</h1>
+        <p style="text-align: center; color: #666;">Combining technical skill with entrepreneurial drive.</p>
+        
+        <div class="biz-card">
+    <h2>Emberharbour</h2>
+    <p>A one-stop digital marketplace for local needs.</p>
+    <a href="Emberharbour.html" class="external-link">Visit My Business &rarr;</a>
+</div>
+        
+
+            <div class="biz-card">
+                <div>
+                    <h2 style="color: var(--header-footer)">Web Architecture</h2>
+                    <p style="margin-top:1rem;">Skilled in developing websites and eager to contribute to dynamic tech environments.</p>
+                </div>
+                <a href="https://your-portfolio-extension.com" target="_blank" class="external-link">
+                    View Project Gallery &rarr;
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Princess Precious. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
